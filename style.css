@@ -1,0 +1,115 @@
+body{   
+    margin: 0px;
+}
+
+.bigContainer{
+    background-color:#b0cece;
+    display: flex;
+    margin: 0px;
+    padding: 0px;
+    align-items:center;
+    min-height: 100vh;
+    justify-content: center;
+    flex-direction: column;
+}
+.container {
+    background-color: pink;
+    padding: 40px 30px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+#noteTitle{
+    margin: 1.5rem 3rem;  
+    padding: 1rem;
+    font-family: cursive;
+    border-radius: 20px;
+    border: 2px solid pink;
+}
+
+#noteTitle:focus {
+  outline: none;
+  border: 2px solid hotpink;
+}
+
+#noteContent{
+    margin: 1.5rem 3rem;  
+    padding: 2rem;
+    border-radius: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+   border: 2px solid pink;
+}
+
+#noteContent:focus {
+  outline: none;
+  border: 2px solid hotpink;
+}
+
+.addNote{
+    padding: 0.8rem;
+    border-radius: 10px;
+    border: navajowhite;
+    margin-left: auto;
+}
+
+.addNote:hover{
+    background-color:deeppink;
+    cursor: pointer;
+}
+
+.notesContainer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.myNotes{
+    background-color: #ffd6de;     
+    width:80%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding :20px;
+    border-radius: 16px;
+    font-family: 'Times New Roman', Times, serif;
+     display: flex;
+    flex-direction: column;
+}
+
+.myNotes h2 {
+    margin-bottom: 10px;
+}
+
+h1{
+    padding: 0.5rem;
+}
+
+.deleteBtn{
+     padding: 1rem;
+    border-radius: 10px;
+    border: navajowhite;
+    cursor: pointer;
+    align-self: flex-end;
+}
+
+.deleteBtn:hover {
+    background-color: red;
+    color: white;
+    transition: background-color 0.2s ease;
+}
+
+.editBtn{
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    border: navajowhite;
+    cursor: pointer;
+    align-self: flex-end;
+}
+
+.editBtn:hover{
+    background-color: blue;
+    color: white;
+    transition: background-color 0.2s ease;
+}
